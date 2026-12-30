@@ -19,35 +19,30 @@
   "cover": null,
   "needs_pc_access": false,
   "about": [
-    "Install on a Marrow server alongside pulse and pulse-client. Clients do not need to install Pulse Vanilla Bridge.",
+    "Install on a Marrow server alongside pulse. Clients do not need to install Pulse Vanilla Bridge.",
     "Bridges single-block vanilla Chests, Trapped Chests, Barrels, Hoppers, Furnaces, Blast Furnaces, and Smokers into cross-mod unloaded Pulse factories (double chests excluded conservatively).",
-    "Original pure-Blood implementation by FloorIsGround under the MIT License (LICENSE included in repo root and packages/pulse_vanilla/)."
+    "Original pure-Blood implementation by FloorIsGround under the MIT License (LICENSE included in repo root and vanilla-mod/)."
   ],
   "versions": [
     {
-      "version": "0.3.0",
+      "version": "0.3.1",
       "mc": "26.4.1",
       "released": "2026-12-30",
-      "notes": "Initial public release of Pulse Vanilla Bridge (0.3.0), aligned with Pulse 0.3.0 and Pulse Client Kit 0.3.0.",
+      "notes": "Self-contained standalone release of Pulse Vanilla Bridge (0.3.1) inlining pulse_client into vanilla-mod/ with SDK-only package.blood deps for clean solo sandboxed .clot builds.",
       "caps": [
         "WorldRead",
         "WorldWrite",
         "Save"
       ],
-      "deps": [
-        {
-          "id": "pulse-client",
-          "req": "^0.3.0"
-        }
-      ],
+      "deps": [],
       "needs_pc_access": false,
       "layers": [
         {
           "kind": "code",
-          "blake3": "f836e0465da00ffd9507b5bdf437150b24bcbdf5c096bb6aa00d0424d0d58ee3",
-          "size": 12032,
+          "blake3": "96e023f1939ec3ae7b6eadef48cb4c88f0078d7a8f34de20d6f3b35bd8d0fb9d",
+          "size": 19205,
           "urls": [
-            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.0/pulse-vanilla-0.3.0.marrow"
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.1/pulse-vanilla-0.3.1.marrow"
           ]
         }
       ]
