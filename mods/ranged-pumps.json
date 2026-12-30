@@ -18,11 +18,11 @@
     "url": "https://github.com/refinedmods/rangedpumps",
     "license": "MIT"
   },
-  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-ranged-pumps/v0.1.2/docs/media/transfer.png",
+  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-ranged-pumps/v0.1.3/docs/media/transfer.png",
   "needs_pc_access": false,
   "about": [
     "Place the pump above a liquid, connect an FE supply and remove any redstone signal. Right-click with an empty main hand to check the liquid, charge and progress.",
-    "A redstone signal pauses scanning while output can continue. Keep the pump and target chunks loaded. The pump can run on its own or use an optional tick service. The gallery disables energy use to show the lava transfer.",
+    "A redstone signal pauses scanning while output can continue. Keep the pump and target chunks loaded. The pump can run on its own or use optional Pulse (pulse 0.1.0+) to schedule loaded scans. The gallery disables energy use to show the lava transfer.",
     "Back up your world before upgrading. The pump waits until it can read its own block and its target. This prevents a partial load from clearing the tank or wasting FE, but cannot recover data already lost.",
     "Pumps count toward motion heightmaps even when paused. Older worlds may need a block update in the affected column.",
     "Original mod and pump textures by Refined Mods. FloorIsGround maintains this unofficial Marrow port. Install it on both the client and the server."
@@ -30,9 +30,9 @@
   "shots": [
     {
       "id": "transfer",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-ranged-pumps/v0.1.2/docs/media/transfer.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-ranged-pumps/v0.1.3/docs/media/transfer.png",
       "title": "The pump replaced the lava source with stone and moved one bucket to the adjacent cauldron.",
-      "before": "https://raw.githubusercontent.com/FloorIsGround/marrow-ranged-pumps/v0.1.2/docs/media/paused.png",
+      "before": "https://raw.githubusercontent.com/FloorIsGround/marrow-ranged-pumps/v0.1.3/docs/media/paused.png",
       "before_label": "Paused by redstone",
       "after_label": "After pumping",
       "same_spot": true
@@ -220,6 +220,37 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.1.3",
+      "mc": "26.4.1",
+      "released": "2026-12-30",
+      "notes": "Migrate optional tick scheduler integration from Marrow Sim Host to Pulse (pulse 0.1.0+, probing pulse.sim.v1 with backwards-compatible fallback).",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Machine",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "e14efdd10b6c4e835d1c33ac299a11531db5f297a7c71c1b913078925872d68a",
+          "size": 40847,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-ranged-pumps/releases/download/v0.1.3/ranged-pumps-0.1.3.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "41229d2cbae456cbd67f43babb8b5395f8762e87367fd1248b6cc030f842288d",
+          "size": 4206,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-ranged-pumps/releases/download/v0.1.3/ranged-pumps-assets-41229d2c.zip"
+          ]
+        }
+      ]
     }
   ]
 }
