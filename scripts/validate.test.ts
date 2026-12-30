@@ -1544,9 +1544,12 @@ describe("allowed licenses", () => {
     "MIT / CC0-1.0",
     "MIT OR Apache-2.0",
     "MIT AND CC0-1.0",
+    "MIT AND Apache-2.0",
+    "MIT AND LGPL-3.0-only",
+    "MIT AND LGPL-3.0-or-later",
   ];
 
-  test("accepts all 17 allowed SPDX license identifiers", () => {
+  test("accepts all 20 allowed SPDX license identifiers", () => {
     expect([...ALLOWED_LICENSES].sort()).toEqual([...expected].sort());
     for (const license of expected) {
       const errs: string[] = [];
@@ -1571,6 +1574,15 @@ describe("allowed licenses", () => {
       ["cc-by-nc-sa-4.0", "use exact SPDX ID 'CC-BY-NC-SA-4.0'"],
       ["BSD", "use exact SPDX ID 'BSD-2-Clause' or 'BSD-3-Clause'"],
       ["Apache 2.0", "use exact SPDX ID 'Apache-2.0'"],
+      ["Apache-2.0 AND MIT", "use exact SPDX ID 'MIT AND Apache-2.0'"],
+      ["MIT AND Apache 2.0", "use exact SPDX ID 'MIT AND Apache-2.0'"],
+      ["MIT AND LGPL-3.0", "use exact SPDX ID 'MIT AND LGPL-3.0-only' or 'MIT AND LGPL-3.0-or-later'"],
+      ["MIT AND LGPL-3.0+", "use exact SPDX ID 'MIT AND LGPL-3.0-or-later'"],
+      ["LGPL-3.0-only AND MIT", "use exact SPDX ID 'MIT AND LGPL-3.0-only'"],
+      ["LGPL-3.0-or-later AND MIT", "use exact SPDX ID 'MIT AND LGPL-3.0-or-later'"],
+      ["mit and apache-2.0", "use exact SPDX ID 'MIT AND Apache-2.0'"],
+      ["mit and lgpl-3.0-only", "use exact SPDX ID 'MIT AND LGPL-3.0-only'"],
+      ["mit and lgpl-3.0-or-later", "use exact SPDX ID 'MIT AND LGPL-3.0-or-later'"],
       ["mit", "use exact SPDX ID 'MIT'"],
       [" MIT ", "use exact SPDX ID 'MIT'"],
     ];

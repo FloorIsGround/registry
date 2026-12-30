@@ -103,6 +103,9 @@ export const ALLOWED_LICENSES = new Set([
   "MIT / CC0-1.0",
   "MIT OR Apache-2.0",
   "MIT AND CC0-1.0",
+  "MIT AND Apache-2.0",
+  "MIT AND LGPL-3.0-only",
+  "MIT AND LGPL-3.0-or-later",
 ]);
 export const COMMUNITY_ONLY_LICENSES = new Set([
   "CC-BY-NC-SA-4.0",
@@ -152,6 +155,15 @@ const LICENSE_HINTS: Readonly<Record<string, readonly string[]>> = {
   "mit/apache-2.0": ["MIT OR Apache-2.0"],
   "mit / apache-2.0": ["MIT OR Apache-2.0"],
   "apache-2.0 or mit": ["MIT OR Apache-2.0"],
+  "apache-2.0 and mit": ["MIT AND Apache-2.0"],
+  "mit and apache 2.0": ["MIT AND Apache-2.0"],
+  "mit and apache-2": ["MIT AND Apache-2.0"],
+  "mit and lgpl-3.0": ["MIT AND LGPL-3.0-only", "MIT AND LGPL-3.0-or-later"],
+  "mit and lgpl-3": ["MIT AND LGPL-3.0-only", "MIT AND LGPL-3.0-or-later"],
+  "mit and lgpl-3.0+": ["MIT AND LGPL-3.0-or-later"],
+  "mit and lgpl-3+": ["MIT AND LGPL-3.0-or-later"],
+  "lgpl-3.0-only and mit": ["MIT AND LGPL-3.0-only"],
+  "lgpl-3.0-or-later and mit": ["MIT AND LGPL-3.0-or-later"],
 };
 
 function formatUnsupportedLicenseError(ctx: string, license: unknown): string {
