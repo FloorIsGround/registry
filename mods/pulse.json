@@ -248,6 +248,27 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.3.0",
+      "mc": "26.4.1",
+      "released": "2026-12-30",
+      "notes": "Add multi-domain cross-mod factory graphs (ops 13-15), wireless cross-dimensional channel ports (PORT_FACE_CHANNEL), half-loaded live boundary streaming (OP_FACTORY_LIVE_TAP op 16), and world-clock hardening while preserving backwards compatibility with op1..op12 and pulse.sim.v1/v2.",
+      "caps": [
+        "WorldRead",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "fa2d09d833a95764c3e20495de5b187737a40bcc0abff91c7505542826e600b5",
+          "size": 97299,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.0/pulse-0.3.0.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
