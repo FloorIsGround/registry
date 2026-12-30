@@ -18,32 +18,32 @@
     "url": "https://github.com/Direwolf20-MC/ChargingGadgets",
     "license": "MIT"
   },
-  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.3/docs/media/running.png",
+  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.4/docs/media/running.png",
   "needs_pc_access": false,
   "about": [
     "Put fuel on the left and a compatible item on the right. One piece of coal produces 20,000 FE over 32 running ticks. Hover over the gauge for energy and burn time.",
-    "Loaded stations always run locally with zero per-tick IPC. With optional Pulse (pulse 0.1.0+) on the server, a closed station can settle unloaded time using its own contents via OP_WORLD_CLOCK. Offline and frozen time do not count.",
+    "Loaded stations always run locally with zero per-tick IPC. With optional Pulse (pulse 0.3.0+) on the server, unloaded stations can join cross-mod FactorySubgraph energy networks as well as settle closed unloaded time via OP_WORLD_CLOCK (pulse 0.1.0+). Offline and frozen time do not count.",
     "Back up your world before upgrading. Older versions cannot read the new saves. Restore a backup if a station already lost its contents. Existing columns may need a block update to include the station in motion heightmaps.",
     "Original mod by Direwolf20, Michael Hillcox and contributors. The port includes five original block textures. FloorIsGround maintains this unofficial Marrow port for both client and server."
   ],
   "shots": [
     {
       "id": "running",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.3/docs/media/running.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.4/docs/media/running.png",
       "title": "The front of a Charging Station changes as the fuel starts burning.",
-      "before": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.3/docs/media/station.png",
+      "before": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.4/docs/media/station.png",
       "before_label": "Station idle",
       "after_label": "Fuel burning",
       "same_spot": true
     },
     {
       "id": "charging",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.3/docs/media/charging.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.4/docs/media/charging.png",
       "title": "Blocks of coal burn in the left slot while the red energy gauge fills."
     },
     {
       "id": "full",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.3/docs/media/full.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-charging-gadgets/v0.2.4/docs/media/full.png",
       "title": "The full station holds 1,000,000 FE after burning five blocks of coal."
     }
   ],
@@ -485,6 +485,41 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.2.4",
+      "mc": "26.4.1",
+      "released": "2026-12-30",
+      "notes": "Add Pulse 0.3.0 FactorySubgraph DOMAIN_ENERGY receive port and internal item-slot delivery edge with WorldSave checkpointing and CLAIM_ONLY | DETACH break guards, keeping zero loaded per-tick IPC and OP_WORLD_CLOCK dormancy.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Assets",
+        "Net",
+        "Machine",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "bbf19352eda4c9f1b968b46f629462c8070092424679cb304b89cda88458f9f0",
+          "size": 67724,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-charging-gadgets/releases/download/v0.2.4/charginggadgets-0.2.4.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "a372977059d7bd56f4cce8833e56b89b7711e501445feb0c143568cb7c8fd59e",
+          "size": 15692,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-charging-gadgets/releases/download/v0.2.4/charginggadgets-assets-a3729770.zip"
+          ]
+        }
+      ]
     }
   ]
 }
