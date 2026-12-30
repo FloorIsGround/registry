@@ -13,7 +13,7 @@
   ],
   "author": "FloorIsGround",
   "official": false,
-  "license": "LGPL-3.0-or-later",
+  "license": "MIT",
   "side": "both",
   "repo": "https://github.com/FloorIsGround/marrow-vein-mining",
   "upstream": {
@@ -22,26 +22,26 @@
     "url": "https://github.com/illusivesoulworks/veinmining",
     "license": "LGPL-3.0-or-later"
   },
-  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-vein-mining/v0.1.0/docs/media/hollow.png",
+  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-vein-mining/v0.1.1/docs/media/hollow.png",
   "needs_pc_access": false,
   "about": [
     "Break a block while standing to mine the vein. Crouch to break just one. Obtain Vein Mining at the enchanting table or apply a book at an anvil.",
     "Drops and XP stay where each block breaks. Normal hunger and durability costs apply. The chain skips block entities and unloaded chunks. Configured limits can reach 256 blocks including the first, which can cause a long tick.",
-    "Illusive Soulworks (TheIllusiveC4) created Vein Mining. FloorIsGround maintains this independent Blood port under LGPL-3.0-or-later with the original license notice and GNU license texts. Minecraft supplies the in-game resources."
+    "Independent clean-room MIT Blood implementation by FloorIsGround inspired by Illusive Soulworks' Vein Mining, with zero bundled upstream code, textures, audio or icons. Includes LICENSE and NOTICE in both repo root and mod/. Minecraft supplies the in-game visuals."
   ],
   "shots": [
     {
       "id": "hollow",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-vein-mining/v0.1.0/docs/media/hollow.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-vein-mining/v0.1.1/docs/media/hollow.png",
       "title": "One break clears the diamond vein. The iron stays put.",
-      "before": "https://raw.githubusercontent.com/FloorIsGround/marrow-vein-mining/v0.1.0/docs/media/vein.png",
+      "before": "https://raw.githubusercontent.com/FloorIsGround/marrow-vein-mining/v0.1.1/docs/media/vein.png",
       "before_label": "Before mining",
       "after_label": "After one break",
       "same_spot": true
     },
     {
       "id": "anvil",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-vein-mining/v0.1.0/docs/media/anvil.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-vein-mining/v0.1.1/docs/media/anvil.png",
       "title": "Apply Vein Mining at an anvil. The cyan line explains how to break just one block."
     }
   ],
@@ -139,6 +139,39 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.1.1",
+      "mc": "26.4.1",
+      "released": "2026-12-30",
+      "notes": "Relicense clean-room Blood implementation under MIT (zero bundled upstream media) and include LICENSE and NOTICE in both repo root and mod/.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Assets",
+        "Net"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "a071926e656050ad1c6bc7c4047dcd466c35540487f86361b054d03c20fc87a0",
+          "size": 16544,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-vein-mining/releases/download/v0.1.1/vein-mining-0.1.1.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "ba8151628811ba5fa0fc42a9b07dfae63971d0280649b3e8a3338ef73f355fc0",
+          "size": 1752,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-vein-mining/releases/download/v0.1.1/vein-mining-assets-ba815162.zip"
+          ]
+        }
+      ]
     }
   ]
 }
