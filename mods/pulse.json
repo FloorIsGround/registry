@@ -136,6 +136,27 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.1.1",
+      "mc": "26.4.1",
+      "released": "2026-12-30",
+      "notes": "Hardening fixes from independent audits, O(E log E) edge sort, O(1) parked-oneshot lookup, and 20-tick coalesced Save.save_blob with immediate boundary flush; zero ABI changes.",
+      "caps": [
+        "WorldRead",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "5c5f409e56f29ca1d03de5d4ba95d376475039bcfbbe6cdc310553d3e0817ed1",
+          "size": 53790,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.1.1/pulse-0.1.1.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
