@@ -13,7 +13,7 @@
   ],
   "author": "FloorIsGround",
   "official": false,
-  "license": "LGPL-3.0-or-later",
+  "license": "MIT AND LGPL-3.0-or-later",
   "side": "both",
   "repo": "https://github.com/FloorIsGround/marrow-comforts",
   "upstream": {
@@ -22,42 +22,42 @@
     "url": "https://github.com/illusivesoulworks/comforts",
     "license": "LGPL-3.0-or-later"
   },
-  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.0/docs/media/camp.png",
+  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.1/docs/media/camp.png",
   "needs_pc_access": false,
   "about": [
     "Use a sleeping bag on two open blocks. Sneak while placing it to leave it out after waking. For a hammock, attach Rope and Nail to two supports with four empty spaces between them, then use the cloth.",
     "Hammocks follow Minecraft's night and thunderstorm rules. Clear daytime stays unchanged. Renamed gear and stacks with custom data can be dyed but stay in your hand if you try to place them.",
-    "Illusive Soulworks (TheIllusiveC4) and contributors created Comforts and its 67 unchanged gameplay textures under LGPL-3.0-or-later. FloorIsGround maintains this unofficial Blood port with independently authored models, recipes and code."
+    "Clean-room Blood implementation, models and recipes by FloorIsGround are licensed under MIT (LICENSE-MIT). Illusive Soulworks (TheIllusiveC4) and contributors created Comforts and the 67 unchanged gameplay textures included under LGPL-3.0-or-later (combined SPDX: MIT AND LGPL-3.0-or-later), with LICENSE, LICENSE-MIT, LICENSE-UPSTREAM, COPYING, COPYING.LESSER.txt and NOTICE."
   ],
   "shots": [
     {
       "id": "camp",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.0/docs/media/camp.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.1/docs/media/camp.png",
       "title": "A red sleeping bag at a spruce camp with a yellow hammock between two trees."
     },
     {
       "id": "sleep",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.0/docs/media/sleep.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.1/docs/media/sleep.png",
       "title": "A camper asleep in a red sleeping bag beside the fire."
     },
     {
       "id": "hammock",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.0/docs/media/hammock.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.1/docs/media/hammock.png",
       "title": "A player resting on the yellow hammock at night."
     },
     {
       "id": "bags",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.0/docs/media/bags.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.1/docs/media/bags.png",
       "title": "All sixteen sleeping bag colors laid out on a spruce floor."
     },
     {
       "id": "cloths",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.0/docs/media/cloths.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.1/docs/media/cloths.png",
       "title": "All sixteen hammock colors hung between rows of posts."
     },
     {
       "id": "knot",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.0/docs/media/knot.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-comforts/v0.1.1/docs/media/knot.png",
       "title": "A loose Rope and Nail beside one supporting the yellow hammock."
     }
   ],
@@ -155,6 +155,39 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.1.1",
+      "mc": "26.4.1",
+      "released": "2026-12-30",
+      "notes": "Relicense clean-room Blood implementation, models and recipes under MIT while keeping the 67 unchanged upstream textures under LGPL-3.0-or-later (MIT AND LGPL-3.0-or-later); align marrow.blood and include full license/notice files in both repo root and mod/.",
+      "caps": [
+        "Render",
+        "WorldRead",
+        "WorldWrite",
+        "Hud",
+        "Net",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "45fe782b44d005ffd9608de2f6b2b44b8b04b9e26528d6f47d246be12cae8cbe",
+          "size": 59274,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-comforts/releases/download/v0.1.1/comforts-0.1.1.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "7acd960340098c0ac9219403e3e509ce6c1274b6a0666c7671cb7492f36effef",
+          "size": 142999,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-comforts/releases/download/v0.1.1/comforts-assets-7acd9603.zip"
+          ]
+        }
+      ]
     }
   ]
 }
