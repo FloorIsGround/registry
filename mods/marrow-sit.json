@@ -265,6 +265,28 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.1.1",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Fixed safe_stand() dismount on zero-collision decor and piers over water/lava, added config_schema() (block_reach_distance, opt-in sit_on_carpets), and 0.5-block multiplayer reach tolerance.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "dae92b26e02db9267f016fd64ec60a1281363857c01ff5870ba253f75a640aeb",
+          "size": 11831,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-sit/releases/download/v0.1.1/marrow-sit-0.1.1.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
