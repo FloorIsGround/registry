@@ -508,6 +508,40 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.1.4",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Use FILTER_NONE on empty parked Pulse troughs so all modded and vanilla animal foods are accepted, plus defensive clamp_settled_stack() overflow split.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Assets",
+        "Net",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "ec1772df918285840e4ffe9f6ffa39d1c5aec6db2fd3beaaf0a2fce9c02999d3",
+          "size": 58290,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-animal-feeding-trough/releases/download/v0.1.4/animal-feeding-trough-0.1.4.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "b9d2449e4e57383a87c07240af509ccc5703dc95108db1816b042ac0bee1223b",
+          "size": 5143,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-animal-feeding-trough/releases/download/v0.1.4/animal-feeding-trough-assets-b9d2449e.zip"
+          ]
+        }
+      ]
     }
   ]
 }
