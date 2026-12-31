@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "carryon",
   "name": "Carry On (Unofficial)",
-  "summary": "Carry chests, barrels, modded containers, farm animals, cats, and small mobs with empty hands.",
+  "summary": "Carry chests (splitting double chests), block entities, animals, cats, small mobs, and optionally any block with empty hands.",
   "category": "utility",
   "categories": [
     "utility",
@@ -25,8 +25,8 @@
   "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-carry-on/v0.1.1/docs/media/carry-chest.png",
   "needs_pc_access": false,
   "about": [
-    "Empty both hands, hold Left Shift and right-click any supported container or passive/pet animal. Right-click a clear spot to set it down, or use the original spot to cancel.",
-    "Double chests, locked/open/active/waterlogged containers, hostile mobs, bosses, players, leashed or mounted mobs, and other players' tamed pets cannot be carried. Containers must fit within 32 KiB and stay within 128 blocks in loaded chunks. Strict companion-handler pinning is optional via carryon.require_reviewed_handlers = \"true\".",
+    "Empty both hands, hold Left Shift and right-click any container, block entity, or passive/pet animal (or set pickup_all_blocks = \"true\" in config/carryon.bcfg to pick up any single block). Right-click a clear spot to set it down, or use the original spot to cancel.",
+    "Locked, open-in-use, or waterlogged containers, multi-block halves (doors/beds), hostile mobs, bosses, players, leashed or mounted mobs, and other players' tamed pets cannot be carried. On death, Carry On sets the load down safely at your death spot or leaves it intact at its source if no safe ground exists.",
     "Independent clean-room MIT Blood implementation by FloorIsGround inspired by Carry On (Tschipp, Purplicious_Cow and cy4n), with zero bundled upstream code, textures, audio or logos. Includes LICENSE and NOTICE in both repo root and mod/. Minecraft supplies all in-game models and visuals."
   ],
   "shots": [
@@ -627,6 +627,39 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.1.3",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Double-chest splitting (zero dropped items, partner flips cleanly to type=single), removed arbitrary container/slot/lit-furnace caps (128 KiB NBT / up to 256 validated slots + non-inventory BlockEntities), safe placement at death spot on PlayerDeath with source fallback, and opt-in pickup_all_blocks = \"true\" in config/carryon.bcfg.",
+      "caps": [
+        "Render",
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Net"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "44b8ea23e3f0c2d7184dc418d1fa2af744c382a3a1a65998e78bd81bc77449b1",
+          "size": 41357,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-carry-on/releases/download/v0.1.3/carryon-0.1.3.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "d07be726deb53799e563b9ed16218d4cf6921aad4cb083c60d8ef2c94855bf50",
+          "size": 395,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-carry-on/releases/download/v0.1.3/carryon-assets-d07be726.zip"
+          ]
+        }
+      ]
     }
   ]
 }
