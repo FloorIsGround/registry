@@ -274,6 +274,28 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.1.2",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Dynamic #minecraft:crops, #c:crops, #minecraft:saplings, and #c:saplings discovery (include_c_tags: true), arbitrary crop max_age, and clean config reload.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "c8d195943ccc0e350c83fdd38a7b6a36471ca89d52cef9f69407866c5999745c",
+          "size": 12571,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-crops-love-rain/releases/download/v0.1.2/crops-love-rain-0.1.2.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
