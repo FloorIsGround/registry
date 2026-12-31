@@ -324,6 +324,39 @@
       ],
       "notes": "Initial Marrow release for Minecraft 26.4.1 (Marrow v0.3.9) with on-device pure-Blood BeeLLM, native Minecraft font speech bubbles, off-thread inference, and native mob directives.",
       "sdk_schema_hash": "0x9EF6883C411F7AA9"
+    },
+    {
+      "version": "0.1.1",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Fixes compatibility with Marrow 0.3.26-0.3.28 and dedicated servers, lowercases bundled asset paths, replaces file-system access with a native in-game config screen backed by Marrow saves, and improves shutdown cleanup.",
+      "caps": [
+        "Assets",
+        "Net",
+        "Render",
+        "Save",
+        "WorldRead",
+        "WorldWrite"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "7c17fdb1a44603afe3a0814c5e2680f858dfbce81cda6f832d8473ba1669c6a7",
+          "size": 106624,
+          "urls": [
+            "https://github.com/FloorIsGround/beeings/releases/download/marrow-v0.1.1/beeings-0.1.1.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "f57754f0ec3aa785c3585a2029d6960d185f6e8fce87cc76f5a96b3b444a9810",
+          "size": 13565747,
+          "urls": [
+            "https://github.com/FloorIsGround/beeings/releases/download/marrow-v0.1.1/beeings-assets-f57754f0.zip"
+          ]
+        }
+      ]
     }
   ]
 }
