@@ -284,6 +284,38 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.1.1",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Suppressed false dark-spawn X markers on non-spawnable redstone/decor blocks and guarded F3 debug chords.",
+      "caps": [
+        "Render",
+        "WorldRead",
+        "Input",
+        "Hud",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "541706efb0b8d4b2ea1be47da53e2324fede9ca65777df5e71b7a7166aed7db7",
+          "size": 23553,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-more-overlays-updated/releases/download/v0.1.1/moreoverlays-0.1.1.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "2832d91eed457c6642c55b4bed8566903d078942c9ca140149d62cd9fe880dd7",
+          "size": 273,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-more-overlays-updated/releases/download/v0.1.1/moreoverlays-assets-2832d91e.zip"
+          ]
+        }
+      ]
     }
   ]
 }
