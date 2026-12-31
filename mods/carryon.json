@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "carryon",
   "name": "Carry On (Unofficial)",
-  "summary": "Move a full chest across the room, take a pig back to its pen or perch a chicken on a pig.",
+  "summary": "Carry chests, barrels, modded containers, farm animals, cats, and small mobs with empty hands.",
   "category": "utility",
   "categories": [
     "utility",
@@ -25,8 +25,8 @@
   "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-carry-on/v0.1.1/docs/media/carry-chest.png",
   "needs_pc_access": false,
   "about": [
-    "Empty both hands, hold Left Shift and right-click a supported container or animal. Use an open spot on a solid floor to set it down. Use the original spot to cancel.",
-    "This port supports 26 container types and seven animal species. Containers must stay in one chunk and fit within 32 KiB. Their original positions remain solid during a move. Open, connected, locked and active containers stay put. Other handlers can block pickup by default.",
+    "Empty both hands, hold Left Shift and right-click any supported container or passive/pet animal. Right-click a clear spot to set it down, or use the original spot to cancel.",
+    "Double chests, locked/open/active/waterlogged containers, hostile mobs, bosses, players, leashed or mounted mobs, and other players' tamed pets cannot be carried. Containers must fit within 32 KiB and stay within 128 blocks in loaded chunks. Strict companion-handler pinning is optional via carryon.require_reviewed_handlers = \"true\".",
     "Independent clean-room MIT Blood implementation by FloorIsGround inspired by Carry On (Tschipp, Purplicious_Cow and cy4n), with zero bundled upstream code, textures, audio or logos. Includes LICENSE and NOTICE in both repo root and mod/. Minecraft supplies all in-game models and visuals."
   ],
   "shots": [
@@ -323,6 +323,39 @@
         }
       ],
       "sdk_schema_hash": "0xE96ABDA453490C51"
+    },
+    {
+      "version": "0.1.2",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Modpack-friendly default (opt-in strict companion pinning via carryon.require_reviewed_handlers), village and unopened LootTable chests with cross-chunk container moves up to 128 blocks, first-class cat coats, dynamic GENERIC_MOB for living passive/pet/small mobs and GENERIC_CONTAINER for modded containers up to 54 slots, instant on_input carry-key sync, and updated actionbar notices.",
+      "caps": [
+        "Render",
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Net"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "85ca202bb417439326a4e4daf61e517a5c16fa542e1ae0caf3763d315c7b5493",
+          "size": 39320,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-carry-on/releases/download/v0.1.2/carryon-0.1.2.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "d07be726deb53799e563b9ed16218d4cf6921aad4cb083c60d8ef2c94855bf50",
+          "size": 395,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-carry-on/releases/download/v0.1.2/carryon-assets-d07be726.zip"
+          ]
+        }
+      ]
     }
   ]
 }
