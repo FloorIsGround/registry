@@ -611,6 +611,41 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.2.5",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Always write component.KEY_BAR when cap > 0 (fixing missing energy bars on newly-crafted Powah / MCNT FE items) and accept the marrow:fe alias on PORT_DOMAIN_ENERGY.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Assets",
+        "Net",
+        "Machine",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "79896ef50cd4fbd8cbcca372da002348b7b065555f1ef2c924b0087334708c00",
+          "size": 67994,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-charging-gadgets/releases/download/v0.2.5/charginggadgets-0.2.5.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "a372977059d7bd56f4cce8833e56b89b7711e501445feb0c143568cb7c8fd59e",
+          "size": 15692,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-charging-gadgets/releases/download/v0.2.5/charginggadgets-assets-a3729770.zip"
+          ]
+        }
+      ]
     }
   ]
 }
