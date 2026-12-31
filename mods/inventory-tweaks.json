@@ -385,6 +385,30 @@
         }
       ],
       "sdk_schema_hash": "0x0E7C79905CECE7B2"
+    },
+    {
+      "version": "0.1.2",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Shulker Box / 3x3 / Hopper / modded storage container sorting (up to 144 slots), unlocked ClientSort player choice, Creative container sorting, and modded armor auto-equip.",
+      "caps": [
+        "WorldRead",
+        "Input",
+        "Hud",
+        "MenuWrite",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "4d87fa26412491b02f2129588361faaefc0a1f5eef58bdf94d2068e21ebdcad9",
+          "size": 38765,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-inventory-tweaks/releases/download/v0.1.2/inventory-tweaks-0.1.2.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
