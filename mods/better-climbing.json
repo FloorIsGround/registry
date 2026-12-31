@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "better-climbing",
   "name": "Better Climbing (Unofficial)",
-  "summary": "Climb ladders, vines, and climbable blocks faster as you ascend, preserving jump arcs with server opt-in gating for multiplayer.",
+  "summary": "Climb ladders and vines faster as you ascend, slide down faster when looking down, and move freely sideways with full server-authoritative physics.",
   "category": "utility",
   "categories": [
     "utility",
@@ -14,37 +14,42 @@
   "author": "FloorIsGround",
   "official": false,
   "license": "CC0-1.0",
-  "side": "both",
+  "side": "server",
   "repo": "https://github.com/FloorIsGround/marrow-better-climbing",
   "upstream": {
     "name": "Better Climbing",
     "url": "https://modrinth.com/mod/better-climbing",
     "license": "CC0-1.0"
   },
-  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/05f91865c3bffd952a8a5c9627b7d36fe0ca288e/docs/media/ladder-climb.png",
+  "cover": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/d8a740329560ac1e458218ff3d00e06bf93171c1/docs/media/ladder-climb.png",
   "needs_pc_access": false,
   "about": [
-    "Hold your movement or jump control while ascending any dry ladder, vine, scaffolding, or #minecraft:climbable block to ramp smoothly from 0.1666 to 0.4116 blocks/tick over 3 seconds while preserving jump arcs. Install on both client and server to opt in on Marrow multiplayer servers (CLIMB_V1 handshake); servers without the mod stay strictly vanilla.",
-    "Version 0.1.0 delivers upward climbing acceleration, jump-arc preservation, and multiplayer server opt-in gating. Fast downward descent and lateral climb speed remain at vanilla 0.15 blocks/tick pending MarrowMC/marrow#4114. Declares InputWrite solely to adjust upward climb velocity; sneaking, waterlogged ladders, flight, vehicles, and non-opted-in servers keep vanilla behavior.",
+    "Ascend dry ladders, vines, scaffolding, and #minecraft:climbable blocks from 0.1666 to 0.4116 blocks/tick over 3 seconds with jump-onto-ladder carry, look down past 20 degrees to descend up to -0.60 blocks/tick, and walk or sprint freely sideways while climbing. Runs purely server-side and syncs automatically to Marrow 0.3.29+ clients over MTR1 with zero client mod required.",
+    "Version 0.2.0 drops InputWrite and Net in favor of Marrow 0.3.29 climbable speed trait scalars, using only WorldRead and WorldWrite. Requires Marrow 0.3.29 or newer; sneaking to stop, waterlogged or submerged ladders, lava, flight, vehicles, spectator mode, and servers without the mod keep vanilla behavior.",
     "Independent clean-room Blood port of Better Climbing v3 by artemis (artemisSystem), dedicated under CC0-1.0 (LICENSE) while preserving the upstream Modrinth CC0-1.0 notice (LICENSE-UPSTREAM) and CurseForge CC-BY-4.0 attribution and change notice (LICENSE-CC-BY, NOTICE). No upstream code or assets are bundled."
   ],
   "shots": [
     {
       "id": "ladder-climb",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/05f91865c3bffd952a8a5c9627b7d36fe0ca288e/docs/media/ladder-climb.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/d8a740329560ac1e458218ff3d00e06bf93171c1/docs/media/ladder-climb.png",
       "title": "Climbing up a stone-brick watchtower ladder at accelerated speed.",
-      "before": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/05f91865c3bffd952a8a5c9627b7d36fe0ca288e/docs/media/ladder-base.png",
+      "before": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/d8a740329560ac1e458218ff3d00e06bf93171c1/docs/media/ladder-base.png",
       "before_label": "Watchtower base",
       "after_label": "Accelerated climb"
     },
     {
+      "id": "ladder-descent",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/d8a740329560ac1e458218ff3d00e06bf93171c1/docs/media/ladder-descent.png",
+      "title": "Looking steeply down the stone-brick watchtower ladder during fast downward descent."
+    },
+    {
       "id": "ladder-top",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/05f91865c3bffd952a8a5c9627b7d36fe0ca288e/docs/media/ladder-top.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/d8a740329560ac1e458218ff3d00e06bf93171c1/docs/media/ladder-top.png",
       "title": "Reaching the top lookout platform after a continuous accelerated climb."
     },
     {
       "id": "vine-climb",
-      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/05f91865c3bffd952a8a5c9627b7d36fe0ca288e/docs/media/vine-climb.png",
+      "art": "https://raw.githubusercontent.com/FloorIsGround/marrow-better-climbing/d8a740329560ac1e458218ff3d00e06bf93171c1/docs/media/vine-climb.png",
       "title": "Climbing rapidly up a mossy cobblestone wall covered in vines."
     }
   ],
@@ -161,6 +166,27 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.2.0",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Moves Better Climbing to pure server-side operation on Marrow 0.3.29+, adding pitch-controlled fast downward descent and uncapped sideways climbing while dropping client installation, InputWrite, and Net.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "91c8b0741e05d9772450ff809a3fbc130151e1e4c32ea0d1a50a74c4cb228b81",
+          "size": 18672,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-better-climbing/releases/download/v0.2.0/better-climbing-0.2.0.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
