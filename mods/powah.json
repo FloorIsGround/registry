@@ -702,6 +702,42 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.1.6",
+      "mc": "26.4.1",
+      "released": "2026-12-31",
+      "notes": "Armor-slot (36..39) charging for Batteries and Player Transmitters, double-chest Energy Hopper support, Iron Jetpacks and Building Gadgets 2 cross-mod charging discovery, and extract-only external FE interop with marrow:fe alias.",
+      "caps": [
+        "Render",
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Assets",
+        "Net",
+        "Machine",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "f0642a41b3d4e9bb58e996031e9d396af0ae47620b3996ddf3cc8842e6c86280",
+          "size": 197833,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-powah/releases/download/v0.1.6/powah-0.1.6.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "b57166fcbf67f08aa4e2391c97e5944eeb989a53f47acbd548485fe72b341680",
+          "size": 659053,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-powah/releases/download/v0.1.6/powah-assets-b57166fc.zip"
+          ]
+        }
+      ]
     }
   ]
 }
