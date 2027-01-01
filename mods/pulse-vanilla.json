@@ -317,6 +317,28 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.3.3",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Aligns offscreen vanilla furnace, hopper, and brewing stand catch-up with Pulse 0.3.3, fixing world-clock decoding, respecting tick-freeze pauses, and hardening save-skew and hot-reload recovery.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "e9cd08d12c8605a2b12be99d266f74e94f92a79ace5eca988d99e08bba198064",
+          "size": 20215,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.3/pulse-vanilla-0.3.3.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
