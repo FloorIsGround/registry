@@ -1844,6 +1844,27 @@
         }
       ],
       "sdk_schema_hash": "0xD00194369BC0651A"
+    },
+    {
+      "version": "0.3.4",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Drop-in performance and conservation hardening release for Pulse on Minecraft 26.4.1 (verified on Marrow 0.3.31) with zero wire, capability, or consumer-contract changes.",
+      "caps": [
+        "WorldRead",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "5964b844abf2b4bfadc82411233d7b13e298facc07db06ce4b202a2d0316855d",
+          "size": 113052,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.4/pulse-0.3.4.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
