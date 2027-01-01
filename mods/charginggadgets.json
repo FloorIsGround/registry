@@ -1787,6 +1787,41 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.2.6",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Aligns optional Pulse offscreen charging with the frozen Pulse v1 spec: emits canonical Marrow energy resource hashes while remaining backwards-compatible with legacy hashes, respects tick-freeze pauses, and automatically recovers after Pulse hot-reloads.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Assets",
+        "Net",
+        "Machine",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "0a346fa169f16d174d6689d970743f5d8c4403f5f71dc05fbc853a53a28497d2",
+          "size": 69690,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-charging-gadgets/releases/download/v0.2.6/charginggadgets-0.2.6.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "a372977059d7bd56f4cce8833e56b89b7711e501445feb0c143568cb7c8fd59e",
+          "size": 15692,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-charging-gadgets/releases/download/v0.2.6/charginggadgets-assets-a3729770.zip"
+          ]
+        }
+      ]
     }
   ]
 }
