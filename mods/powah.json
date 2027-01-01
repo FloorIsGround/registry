@@ -2119,6 +2119,42 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.1.7",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Aligns optional Pulse offscreen energy graphs with the frozen Pulse v1 spec: emits canonical Marrow energy resource hashes while remaining backwards-compatible with legacy hashes, respects tick-freeze pauses, and automatically recovers after Pulse hot-reloads.",
+      "caps": [
+        "Render",
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Assets",
+        "Net",
+        "Machine",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "acc7f599f0a8bedde54cc8dcb1c2f1c90966c07b6edd552c08a696b7381abf73",
+          "size": 198416,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-powah/releases/download/v0.1.7/powah-0.1.7.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "b57166fcbf67f08aa4e2391c97e5944eeb989a53f47acbd548485fe72b341680",
+          "size": 659053,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-powah/releases/download/v0.1.7/powah-assets-b57166fc.zip"
+          ]
+        }
+      ]
     }
   ]
 }
