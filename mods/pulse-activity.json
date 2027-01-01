@@ -580,6 +580,28 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.3.3",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Aligns unloaded world-tick catch-up with Pulse 0.3.3, respecting /tick freeze and tick-hold pauses, fixing world-clock decoding, and hardening hot-reload recovery and conservation.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "309ab4143298928c63e388382e742d5cf099514f5748caa7e87562d7be3ce714",
+          "size": 36504,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.3/pulse-activity-0.3.3.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
