@@ -1282,6 +1282,27 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.3.3",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Freezes the Pulse v1 wire and conservation spec, aligns energy/heat hashes and 81,000 droplets/bucket fluid units with Marrow, adds tick-hold and /tick freeze zero-advancement, fixes world-clock client decoding, and hardens quarantine recovery and crash-replay conservation.",
+      "caps": [
+        "WorldRead",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "028f0321a328940170a1bf1efe3d55f02c0d8993f40776f42da76575f32bc969",
+          "size": 104820,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.3/pulse-0.3.3.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
