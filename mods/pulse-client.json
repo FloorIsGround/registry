@@ -601,6 +601,24 @@
         }
       ],
       "sdk_schema_hash": "0xD00194369BC0651A"
+    },
+    {
+      "version": "0.3.4",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Version-aligned Pulse Client Kit release for Pulse 0.3.4 (verified on Marrow 0.3.31) with zero wire or API breaking changes.",
+      "caps": [],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "02754da11c9b09b4b9fdf2bbf287339556e152bae5eeba2a8a3ea51d0764c934",
+          "size": 13375,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.4/pulse-client-0.3.4.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
