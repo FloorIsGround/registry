@@ -1741,6 +1741,39 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.1.4",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Reconnects placed single chests into vanilla double chests when setting a carried chest down beside an adjacent single chest (including copper chests), keeping sneak-on-floor single and preserving all 54 slots.",
+      "caps": [
+        "Render",
+        "WorldRead",
+        "WorldWrite",
+        "Input",
+        "Hud",
+        "Net"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "52c4d864ed922e9125e705b92a953dc4b7e0124ec371152dc9b4e56c47631e16",
+          "size": 32532,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-carry-on/releases/download/v0.1.4/carryon-0.1.4.marrow"
+          ]
+        },
+        {
+          "kind": "assets",
+          "blake3": "d07be726deb53799e563b9ed16218d4cf6921aad4cb083c60d8ef2c94855bf50",
+          "size": 395,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-carry-on/releases/download/v0.1.4/carryon-assets-d07be726.zip"
+          ]
+        }
+      ]
     }
   ]
 }
