@@ -963,6 +963,28 @@
         }
       ],
       "sdk_schema_hash": "0xD00194369BC0651A"
+    },
+    {
+      "version": "0.3.4",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Drop-in performance and conservation hardening release aligned with Pulse 0.3.4 (verified on Marrow 0.3.31) with zero wire or capability changes.",
+      "caps": [
+        "WorldRead",
+        "WorldWrite",
+        "Save"
+      ],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "e37a00275fb92818519797f46268653bc40ae4448b3a09d76602dfe1339102df",
+          "size": 37160,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.4/pulse-activity-0.3.4.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
