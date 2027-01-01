@@ -312,6 +312,24 @@
         }
       ],
       "sdk_schema_hash": "0x8F404B6796D99DF1"
+    },
+    {
+      "version": "0.3.3",
+      "mc": "26.4.1",
+      "released": "2027-01-01",
+      "notes": "Updates the Pulse Client Kit to the frozen Pulse v1 spec, adding canonical Marrow energy/heat resource hashes, 81,000 droplets/bucket fluid constants, skew-safe delta helpers, and the world-clock decode fix.",
+      "caps": [],
+      "needs_pc_access": false,
+      "layers": [
+        {
+          "kind": "code",
+          "blake3": "557a06efbbdd8008ba6844e728026f3ff24bef0d55a48da6c742303ae3a26d84",
+          "size": 13375,
+          "urls": [
+            "https://github.com/FloorIsGround/marrow-pulse/releases/download/v0.3.3/pulse-client-0.3.3.marrow"
+          ]
+        }
+      ]
     }
   ]
 }
